@@ -1,8 +1,8 @@
 version: 3
 automerge: true #자동머지 여부
 projects:
-  - name: init/brighthuny-id
-    dir: ecr/brighthuny-id/ap-northeast-2
+  - name: ecr/brighthuny-id
+    dir: terraform/ecr/brighthuny-id/ap-northeast-2
     workspace: default
     terraform_version: 1.3.7
     autoplan:
